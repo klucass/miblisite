@@ -58,6 +58,7 @@ Use esta tabela para escolher links internos (`/blog/<slug>/`).
 | `como-fazer-lancamento-de-infoproduto` | como fazer lançamento de infoproduto | 2026-10-31 |
 | `order-bump-e-upsell-como-usar` | order bump e upsell como usar | 2026-11-03 |
 | `como-vender-no-whatsapp-produto-digital` | como vender no whatsapp produto digital | 2026-11-10 |
+| `como-fazer-email-marketing-para-infoprodutor` | como fazer email marketing para infoprodutor | 2026-11-17 |
 
 ---
 
@@ -117,7 +118,7 @@ Use esta tabela para escolher links internos (`/blog/<slug>/`).
 | 33 | como fazer lançamento de infoproduto | Cronograma prático de lançamento sem equipe grande. Infoprodutor | usada 2026-10-31 |
 | 34 | order bump e upsell como usar | Aumentar ticket médio sem tráfego novo. Infoprodutor escalando | usada 2026-11-03 |
 | 35 | como vender no whatsapp produto digital | Transformar conversa em link de checkout, sem cobrança manual. Expert / iniciante | usada 2026-11-10 |
-| 36 | como fazer email marketing para infoprodutor | Sequência mínima que converte lead em cliente. Criador de conteúdo | pendente |
+| 36 | como fazer email marketing para infoprodutor | Sequência mínima que converte lead em cliente. Criador de conteúdo | usada 2026-11-17 |
 | 37 | como escolher nicho de infoproduto | Critério de demanda × concorrência × sua autoridade. Criador iniciante | pendente |
 | 38 | como vender assinatura recorrente | Modelo de receita previsível aplicado a produto digital. Infoprodutor | pendente |
 | 39 | como usar ia para criar produto digital | Acelerar produção sem entregar conteúdo genérico. Todas | pendente |
