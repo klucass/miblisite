@@ -14,7 +14,7 @@ Você usa a Miblify para vender e-books, cursos, consultorias, templates, arquiv
 ## Por que escolher a Miblify?
 
 ### Preço justo
-Cobramos 2% por venda aprovada. Toda segunda-feira somamos as vendas da semana anterior, de segunda a domingo, e cobramos no cartão de crédito que você cadastrar. Pedidos cancelados ou estornados até o fechamento da semana ficam de fora. Não existe mensalidade, taxa de adesão nem multa de cancelamento. Se você não vender, não paga nada.
+Cobramos 2% por venda aprovada. Toda segunda-feira somamos as vendas da semana anterior, de segunda a domingo, e cobramos no cartão de crédito que você cadastrar. Pedidos que nunca foram pagos não entram na conta. Não existe mensalidade, taxa de adesão nem multa de cancelamento. Se você não vender, não paga nada.
 
 ### Rápido para começar
 Criar a conta, cadastrar o produto e vender leva menos tempo do que o café esfriar.
