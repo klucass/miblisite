@@ -41,6 +41,15 @@ Bom para venda consultiva, quando o vendedor já coletou os dados por chat.
 
 ---
 
+## UTMs e origem da venda
+
+Se o link de checkout tiver parâmetros de rastreamento (`utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, `utm_content`, além de `src` e `sck`, usados pela UTMify), a Miblify guarda esses valores até a venda. Eles aparecem no detalhe do pedido, alimentam o relatório de origem das vendas no painel e vão no [webhook](/help/integrations/webhook-payload/), dentro de `data.tracking`.
+
+Funciona também quando o cliente entra pela vitrine da loja, recarrega a página ou volta depois pelo mesmo navegador (os valores ficam guardados por 30 dias). Basta manter os parâmetros no link da sua página de vendas:
+`https://loja.miblify.com/curso-completo?utm_source=facebook&utm_medium=cpc&utm_campaign=lancamento`
+
+---
+
 ## Detalhes que evitam dor de cabeça
 
 Espaços precisam virar `+` ou `%20`. O valor de `coupon` é convertido para maiúsculas antes da busca, então não se preocupe com a caixa das letras.

@@ -17,7 +17,8 @@ A cada venda confirmada, a Miblify envia uma requisição POST em JSON para a UR
     "order": { ... },
     "customer": { ... },
     "store": { ... },
-    "items": [ ... ]
+    "items": [ ... ],
+    "tracking": { ... }
   }
 }
 ```
@@ -26,7 +27,7 @@ A cada venda confirmada, a Miblify envia uma requisição POST em JSON para a UR
 |--------------|----------|----------------------------------------------------------------|
 | `event`      | string   | Tipo do evento. Atualmente, sempre `order.paid`.               |
 | `created_at` | string   | Data e hora do disparo do webhook, no formato ISO 8601 (UTC).  |
-| `data`       | object   | Objeto contendo os dados do pedido, cliente, loja e itens.     |
+| `data`       | object   | Objeto contendo os dados do pedido, cliente, loja, itens e origem da visita. |
 
 ## Objeto `data.order`
 
@@ -78,6 +79,24 @@ Lista de itens vendidos no pedido.
 | `price_cents`| integer  | Preço unitário do item, em centavos.                    |
 | `quantity`   | integer  | Quantidade comprada.                                    |
 
+## Objeto `data.tracking`
+
+Origem da visita que gerou a venda: os parâmetros de rastreamento que estavam no link usado para chegar ao checkout (por exemplo, o link da sua página de vendas). O objeto vem sempre com todas as chaves; a que não estava no link chega como `null`.
+
+| Campo          | Tipo    | Descrição                                                         |
+|----------------|---------|-------------------------------------------------------------------|
+| `utm_source`   | string  | Origem do tráfego (ex.: `facebook`, `google`). Pode ser `null`.   |
+| `utm_medium`   | string  | Meio (ex.: `cpc`, `email`). Pode ser `null`.                      |
+| `utm_campaign` | string  | Nome da campanha. Pode ser `null`.                                |
+| `utm_term`     | string  | Termo ou palavra-chave. Pode ser `null`.                          |
+| `utm_content`  | string  | Conteúdo ou criativo do anúncio. Pode ser `null`.                 |
+| `src`          | string  | Parâmetro `src` do link, usado por ferramentas como a UTMify. Pode ser `null`. |
+| `sck`          | string  | Parâmetro `sck` do link, usado por ferramentas como a UTMify. Pode ser `null`. |
+
+:::tip
+Os parâmetros ficam guardados por 30 dias no navegador do cliente, na sua loja. Se ele abrir o link da campanha, sair e voltar depois direto pelo checkout ou pela vitrine, a venda ainda chega com a origem da campanha. Um link novo com parâmetros substitui os anteriores.
+:::
+
 ## Exemplo completo
 
 Um envio fictício, com todos os campos preenchidos:
@@ -118,12 +137,21 @@ Um envio fictício, com todos os campos preenchidos:
         "price_cents": 14900,
         "quantity": 1
       }
-    ]
+    ],
+    "tracking": {
+      "utm_source": "facebook",
+      "utm_medium": "cpc",
+      "utm_campaign": "lancamento-marco",
+      "utm_term": null,
+      "utm_content": "video-depoimento",
+      "src": null,
+      "sck": null
+    }
   }
 }
 ```
 
-Lendo esse exemplo: Maria Oliveira comprou o Curso Completo de Marketing Digital por R$ 149,00, usou o cupom LANCAMENTO20 e pagou R$ 129,00 depois dos R$ 20,00 de desconto. O pagamento foi confirmado às 14:29:45 UTC.
+Lendo esse exemplo: Maria Oliveira comprou o Curso Completo de Marketing Digital por R$ 149,00, usou o cupom LANCAMENTO20 e pagou R$ 129,00 depois dos R$ 20,00 de desconto. O pagamento foi confirmado às 14:29:45 UTC, e ela chegou pelo anúncio do Facebook da campanha `lancamento-marco`.
 
 ## Observações sobre valores
 
