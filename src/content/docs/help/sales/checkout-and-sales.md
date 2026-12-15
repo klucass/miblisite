@@ -1,6 +1,6 @@
 ---
 title: Checkout e vendas
-description: Entenda como funciona o checkout, o pagamento por Pix e o acompanhamento de vendas na Miblify.
+description: Entenda como funciona o checkout, o pagamento por Pix e cartão de crédito e o acompanhamento de vendas na Miblify.
 sidebar:
   order: 1
 ---
@@ -23,9 +23,15 @@ O checkout muda conforme o produto:
 
 | Tipo do produto | Checkout exibido |
 |-----------------|------------------|
-| Pago | Formulário de dados pessoais e pagamento por Pix. |
+| Pago | Formulário de dados pessoais e pagamento por Pix, cartão de crédito ou os dois. |
 | Gratuito | Checkout simplificado, sem etapa de pagamento. |
 | Em rascunho | Página avisando que o produto ainda não está disponível. |
+
+## Formas de pagamento no checkout
+
+O checkout mostra só as formas de pagamento que têm um gateway escolhido. Você define isso em **Integrações**, na aba **Gateways de pagamento**, no bloco **Configuração de Pagamento**: um gateway para **Cartão de Crédito** e outro para **Pix**. Se só o Pix estiver configurado, o cliente vê só o Pix, e o mesmo vale para o cartão.
+
+Hoje o cartão de crédito funciona com o Mercado Pago. O Pix funciona com o Mercado Pago ou com o Pague Dev. Veja como conectar em [configurando pagamentos](/help/payments/setup-payments/).
 
 ## Compra paga com Pix
 
@@ -34,6 +40,30 @@ O checkout muda conforme o produto:
 3. A Miblify gera o código Pix pelo gateway que você conectou.
 4. O cliente vai para a página de finalização e pode copiar o código ou escanear o QR Code.
 5. Quando o banco confirma o pagamento, o pedido passa para pago automaticamente.
+
+## Compra paga com cartão de crédito
+
+1. O cliente preenche nome, e-mail e CPF.
+2. Escolhe **Cartão de Crédito**.
+3. Digita número, validade, código de segurança e o nome como está no cartão.
+4. Escolhe o número de parcelas.
+5. Clica em **Finalizar Pagamento**.
+
+Se o pagamento for aprovado, o cliente vai para a tela "Pagamento aprovado!" e o pedido passa para pago na hora, com o acesso liberado.
+
+Se o banco recusar, o cliente continua no checkout e vê o motivo, quando o Mercado Pago informa: saldo insuficiente, código de segurança incorreto, cartão bloqueado, entre outros. Ele pode corrigir os dados, tentar outro cartão ou pagar com Pix.
+
+### Parcelamento
+
+O campo **Parcelamento** aparece depois que o cliente digita os seis primeiros números do cartão. As opções vêm do Mercado Pago, já com o valor de cada parcela e o total, e a primeira opção vem marcada.
+
+Quem define o número de parcelas e os juros é o Mercado Pago, de acordo com o cartão e com as condições de parcelamento da sua conta de lá. A Miblify não cobra nem define juros. O pedido fica registrado na Miblify com o preço do produto, já descontado o cupom, se houver. Os juros de parcelamento, quando existem, são cobrados pelo Mercado Pago do cliente.
+
+Se o cliente aplicar um cupom depois de digitar o cartão, as parcelas são recalculadas com o novo valor.
+
+### Assinaturas
+
+O tipo de produto Assinatura ainda aparece como "em breve" no cadastro. Por enquanto, todo produto pago é cobrado uma única vez, no Pix ou no cartão.
 
 ## Compra de produto gratuito
 

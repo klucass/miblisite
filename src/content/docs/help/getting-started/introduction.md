@@ -14,7 +14,7 @@ Você usa a Miblify para vender e-books, cursos, consultorias, templates, arquiv
 ## Por que escolher a Miblify?
 
 ### Preço justo
-Cobramos 2% por venda aprovada. Não existe mensalidade, taxa de adesão nem multa de cancelamento. Se você não vender, não paga nada.
+Cobramos 2% por venda aprovada, somados uma vez por mês e cobrados no cartão de crédito que você cadastrar. Pedidos cancelados ou estornados ficam de fora. Não existe mensalidade, taxa de adesão nem multa de cancelamento. Se você não vender, não paga nada.
 
 ### Rápido para começar
 Criar a conta, cadastrar o produto e vender leva menos tempo do que o café esfriar.
@@ -23,7 +23,7 @@ Criar a conta, cadastrar o produto e vender leva menos tempo do que o café esfr
 Criador de conteúdo, infoprodutor, consultor, freelancer: a ideia é encurtar o caminho entre o seu produto e o seu cliente.
 
 ### Pagamentos diretos
-Conecte sua conta do Mercado Pago (outros gateways vêm depois) e receba no prazo que você combinou com o gateway. Sem tarifa de saque, sem teto de vendas.
+Conecte sua conta do Mercado Pago ou da Pague Dev e receba no prazo que você combinou com o gateway. Sem tarifa de saque, sem teto de vendas.
 
 ### A Miblify não é um gateway de pagamento
 

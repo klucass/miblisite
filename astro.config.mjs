@@ -48,6 +48,10 @@ export default defineConfig({
           items: [{ autogenerate: { directory: "help/sales" } }],
         },
         {
+          label: "E-mail marketing",
+          items: [{ autogenerate: { directory: "help/email-marketing" } }],
+        },
+        {
           label: "Integrações",
           items: [{ autogenerate: { directory: "help/integrations" } }],
         },

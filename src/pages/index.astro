@@ -40,7 +40,15 @@ const faq = [
   },
   {
     q: "Preciso cadastrar cartão de crédito para começar?",
-    a: "Não. Como não tem mensalidade, você cria a conta, monta a loja e começa a vender sem informar dados de cobrança.",
+    a: "Não. Você cria a conta, monta a loja e começa a vender sem informar dados de cobrança. O cartão só é pedido depois das primeiras vendas, para a cobrança mensal dos 2%.",
+  },
+  {
+    q: "Quais formas de pagamento meus clientes podem usar?",
+    a: "Pix e cartão de crédito, com parcelamento, pelo Mercado Pago. Se preferir, o Pix também pode passar pela Pague Dev. O dinheiro cai direto na sua conta do gateway.",
+  },
+  {
+    q: "Tem área de membros?",
+    a: "Tem. Seus clientes acessam tudo na Minha Biblioteca, organizado em módulos. Você pode liberar o conteúdo de uma vez ou aos poucos, e os PDFs saem com marca d'água identificando o comprador.",
   },
   {
     q: "Preciso de CNPJ para começar a vender?",
@@ -52,7 +60,7 @@ const faq = [
   },
   {
     q: "Como a taxa de 2% é cobrada?",
-    a: "Quando você começar a vender, o sistema pede seus dados de pagamento para fazer a cobrança das comissões.",
+    a: "Uma vez por mês. A Miblify soma os pedidos pagos do mês anterior e cobra 2% desse total no cartão de crédito que você cadastrar. Pedidos cancelados ou estornados ficam de fora da conta.",
   },
 ];
 
@@ -263,11 +271,28 @@ const jsonLd = {
       </div>
       <div class="bg-white p-5 rounded-lg relative reveal-scale">
         <Image src={pinkStar} alt="Miblify" class="size-12 absolute -top-5 left-5" />
-        <p>Checkout transparente com sua marca. Cupons de desconto e recuperação de carrinhos abandonados.</p>
+        <p>
+          Checkout transparente com sua marca, com Pix e cartão de crédito parcelado. Cupons de desconto e recuperação de
+          carrinhos abandonados.
+        </p>
       </div>
       <div class="bg-white p-5 rounded-lg relative reveal-scale">
         <Image src={question} alt="Miblify" class="size-12 absolute -top-5 left-5" />
-        <p>Mantenha sua comunidade atualizada com email marketing integrado.</p>
+        <p>
+          E-mail marketing incluso: sequências automáticas depois da compra e campanhas para quem comprou cada produto.
+        </p>
+      </div>
+      <div class="bg-white p-5 rounded-lg relative reveal-scale">
+        <Image src={chefKiss} alt="Miblify" class="size-12 absolute -top-5 left-5" />
+        <p>Área de membros com módulos liberados no seu ritmo, de uma vez ou aos poucos.</p>
+      </div>
+      <div class="bg-white p-5 rounded-lg relative reveal-scale">
+        <Image src={eyes} alt="Miblify" class="size-12 absolute -top-5 left-5" />
+        <p>PDF com marca d'água identificando o comprador, para desestimular o compartilhamento.</p>
+      </div>
+      <div class="bg-white p-5 rounded-lg relative reveal-scale">
+        <Image src={setinhas} alt="Miblify" class="size-12 absolute -top-5 left-5" />
+        <p>Pixels do Meta, Google e TikTok e webhooks para ligar sua loja ao que você já usa.</p>
       </div>
       <div class="bg-white p-5 rounded-lg relative reveal-scale">
         <Image src={moneys} alt="Miblify" class="size-12 absolute -top-5 left-5" />

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Na Miblify você pode cadastrar produtos digitais pagos, gratuitos ou por assinatura.
+Na Miblify você pode cadastrar produtos digitais pagos ou gratuitos. A venda por assinatura ainda não está disponível.
 
 ## Criando um novo produto
 
@@ -16,7 +16,7 @@ Na Miblify você pode cadastrar produtos digitais pagos, gratuitos ou por assina
 | Campo         | Descrição                                                                 |
 |---------------|---------------------------------------------------------------------------|
 | Nome          | Nome do produto, entre 3 e 100 caracteres.                               |
-| Tipo          | Escolha entre Pagamento único, Gratuito ou Assinatura. |
+| Tipo          | Escolha entre Pagamento único ou Gratuito. A opção Assinatura aparece como "em breve". |
 | Slug (URL)    | Endereço do produto na loja. Apenas letras minúsculas, números e hifens.  |
 | Preço         | Valor em reais, por exemplo R$ 99,00. Produtos gratuitos sempre têm preço zero.  |
 | Descrição     | Texto descritivo sobre o produto. Aparece na página de checkout.          |
@@ -29,11 +29,7 @@ Na tela de edição do produto, use o campo de upload de imagem. São aceitos ar
 
 ## Adicionando arquivos para entrega
 
-Para produtos digitais, na aba **Conteúdo** você pode anexar arquivos que serão disponibilizados ao comprador após a confirmação do pagamento.
-
-Os entregáveis ficam organizados em módulos, então crie pelo menos um módulo antes de anexar qualquer coisa. Cada arquivo pode ter até 100 MB. Executáveis (.exe, .sh), HTML e JavaScript não são aceitos.
-
-Para remover um arquivo específico, selecione-o na lista de anexos e confirme a remoção.
+Os arquivos que o cliente recebe ficam na aba **Conteúdo**, que aparece depois que o produto é criado. Eles são organizados em módulos, e cada módulo pode ser liberado na hora, alguns dias após a compra ou numa data fixa. O passo a passo está em [Conteúdo, módulos e entrega](/help/products/content-and-delivery/).
 
 ## Status do produto
 

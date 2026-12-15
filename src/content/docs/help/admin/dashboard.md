@@ -95,14 +95,19 @@ Cada item é marcado sozinho conforme você avança, e o checklist some quando t
 
 ## Menu lateral
 
-| Área | Função |
-|------|--------|
-| Dashboard | Visão geral de métricas e vendas recentes. |
-| Produtos | Criar, editar, publicar e gerenciar produtos. |
-| Pedidos | Listar e acompanhar todos os pedidos da loja. |
-| Configurações da Loja | Editar nome, URL, logo e descrição da loja. |
-| Integrações de Pagamento | Conectar gateways de pagamento. |
-| Integrações | Configurar webhooks e pixels de rastreamento. |
+O menu é dividido em três grupos.
+
+| Grupo | Área | Função |
+|-------|------|--------|
+| Menu | Dashboard | Visão geral de métricas e vendas recentes. |
+| Menu | Produtos | Criar, editar, publicar e gerenciar produtos e o [conteúdo entregue](/help/products/content-and-delivery/). |
+| Menu | Pedidos | Listar e acompanhar todos os pedidos da loja. |
+| Menu | Clientes | Ver o histórico de cada cliente e [liberar ou revogar acesso](/help/sales/customers/) a produtos. |
+| Menu | Cupons | Criar e gerenciar [cupons de desconto](/help/sales/coupons/). |
+| E-mail marketing | Sequências | Montar [sequências de e-mails](/help/email-marketing/sequences/) enviadas automaticamente. |
+| E-mail marketing | Campanhas | Criar e disparar [campanhas de e-mail](/help/email-marketing/broadcasts/). |
+| Configurações | Minha loja | Editar nome, URL, logo e descrição da loja. |
+| Configurações | Integrações | Conectar [gateways de pagamento](/help/payments/setup-payments/), configurar [webhooks](/help/integrations/webhooks/) e [pixels de rastreamento](/help/integrations/pixels/). |
 
 ## Vitrine pública
 

@@ -43,5 +43,6 @@ Você também pode definir uma data de início, a partir da qual o cupom passa a
 
 A chave **Cupom ativo** desliga o código a qualquer momento. Cupons inativos não são aceitos no checkout, mesmo dentro do prazo de validade.
 
-> [!TIP]
-> A coluna "Limites e Uso", na listagem de cupons, mostra quantas vezes cada código já foi usado.
+:::tip
+A coluna "Limites e Uso", na listagem de cupons, mostra quantas vezes cada código já foi usado.
+:::

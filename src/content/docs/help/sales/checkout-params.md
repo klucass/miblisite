@@ -2,7 +2,7 @@
 title: Parâmetros da URL de checkout
 description: Saiba como pré-preencher informações do cliente no checkout usando parâmetros na URL.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Você pode chegar no checkout com os campos do cliente já preenchidos, passando as informações na própria URL. Quanto menos o cliente tem que digitar, menos gente desiste no meio do caminho. Também dá para aplicar um cupom sozinho, sem pedir que ninguém decore um código.

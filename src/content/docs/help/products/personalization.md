@@ -2,7 +2,7 @@
 title: Personalização de produtos
 description: Aprenda como personalizar a experiência do cliente após a compra, customizando e-mails e páginas de confirmação.
 sidebar:
-  order: 2
+  order: 3
 ---
 
 Cada produto pode ter sua própria mensagem de fim de compra: o que aparece na página de sucesso e o que vai no e-mail de confirmação. Assim a comunicação fica com a cara da sua marca, e não com a nossa.
@@ -27,8 +27,9 @@ Por padrão o botão leva o cliente para a Minha Biblioteca, mas você pode apon
 
 Assim que o pagamento é confirmado, a Miblify envia um e-mail automático para o cliente. Você controla o texto do corpo, o rótulo do botão principal e o endereço para onde esse botão aponta.
 
-> [!TIP]
-> Use o link do e-mail para dar acesso imediato ao conteúdo que o cliente acabou de comprar.
+:::tip
+Use o link do e-mail para dar acesso imediato ao conteúdo que o cliente acabou de comprar.
+:::
 
 ---
 
