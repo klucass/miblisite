@@ -44,7 +44,7 @@ O dinheiro cai na sua conta do gateway, e os saques continuam sob seu controle.
 
 ## Usando mais de um gateway
 
-Se você conectar mais de um gateway, pode escolher qual deles processa cada método de pagamento. Cartão de crédito e Pix podem ir para gateways diferentes, desde que cada um esteja configurado na sua conta.
+Se você conectar mais de um gateway, pode escolher qual deles processa cada método de pagamento. Cartão de crédito e Pix podem ir para gateways diferentes, desde que cada um esteja configurado na sua conta. Para cartão de crédito, hoje só o Mercado Pago aparece como opção.
 
 ## Próximo passo
 

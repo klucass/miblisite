@@ -96,7 +96,7 @@ O envio não pode ser desfeito. Depois que a campanha sai, ela não pode mais se
 
 A data precisa ser no futuro. A campanha sai na hora marcada, com alguns minutos de diferença, porque os agendamentos são processados em rodadas.
 
-Enquanto está agendada, a campanha pode ser editada. Clique em **Salvar rascunho** para gravar as mudanças: o agendamento continua valendo. Para desistir do envio, abra a campanha e clique em **Cancelar**, no aviso com a data do agendamento. Ela volta a ser rascunho.
+Enquanto está agendada, a campanha pode ser editada. Clique em **Salvar alterações** para gravar as mudanças: o agendamento continua valendo, e a mensagem de confirmação mostra a data e a hora do envio. Para desistir do envio, abra a campanha e clique em **Cancelar**, no aviso com a data do agendamento. Ela volta a ser rascunho.
 
 Depois que o envio começa, não dá mais para cancelar.
 

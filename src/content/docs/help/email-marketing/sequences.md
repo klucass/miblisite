@@ -82,12 +82,13 @@ O assunto e o conteúdo precisam estar preenchidos para o teste funcionar.
 
 ## Quando a sequência para para um cliente
 
-Antes de cada envio, a Miblify confere duas coisas:
+Antes de cada envio, a Miblify confere três coisas:
 
-- **Comprou um produto de saída.** Se o cliente tem um pedido pago de algum produto marcado em **Para de enviar se a pessoa comprar**, ele sai da sequência e não recebe mais nada.
+- **Comprou um produto de saída.** Se o cliente comprou, depois de entrar na sequência, algum produto marcado em **Para de enviar se a pessoa comprar**, ele sai da sequência e não recebe mais nada. Isso conta como conversão.
+- **Pedido reembolsado ou estornado.** Se a compra que colocou o cliente na sequência foi reembolsada ou contestada, ele sai. A exceção é quando ele ainda tem outra compra paga do mesmo produto.
 - **Descadastrou-se.** Se o cliente clicou no link de descadastro de qualquer e-mail da sua loja, ele também sai.
 
-A conferência do produto de saída olha todas as compras do cliente na loja, não só as feitas depois que ele entrou na sequência. Quem já tinha o produto de saída antes é encerrado no primeiro envio, sem receber nenhum e-mail.
+Quem já tinha o produto de saída antes de entrar na sequência sai no primeiro envio, sem receber nenhum e-mail, e não conta como conversão.
 
 ---
 
@@ -97,13 +98,15 @@ A chave na coluna **Status**, na lista de sequências, liga e desliga a sequênc
 
 Quando você pausa:
 
-- Ninguém novo entra.
-- Os clientes que já estavam na sequência param de receber e ficam esperando.
+- Os e-mails param de sair. Quem já estava na sequência fica esperando.
+- As compras continuam sendo registradas. Quem comprar o produto durante a pausa entra quando você ativar de novo.
 
 Quando você ativa de novo:
 
-- Entram só as compras feitas a partir desse momento. Quem comprou enquanto a sequência estava pausada fica de fora.
+- Quem comprou durante a pausa entra e começa do primeiro e-mail, no ritmo normal da sequência.
 - Quem já estava na sequência continua de onde parou. Se algum e-mail ficou atrasado durante a pausa, ele sai logo, e os seguintes respeitam o intervalo entre eles.
+
+Uma sequência criada já pausada e nunca ativada não puxa compras antigas: só entra quem comprar a partir da primeira ativação.
 
 Só é possível ativar uma sequência que tenha pelo menos um e-mail.
 
@@ -136,10 +139,10 @@ Dentro da sequência, cada e-mail mostra quantas vezes foi enviado. No fim da p�
 |----------|-------------|
 | Em andamento | Ainda vai receber e-mails. |
 | Concluída | Já recebeu todos os e-mails. |
-| Encerrada | Saiu antes do fim. O motivo aparece embaixo: "Comprou o produto de saída" ou "Descadastrou-se". |
+| Encerrada | Saiu antes do fim. O motivo aparece embaixo: "Comprou o produto de saída", "Já tinha o produto de saída", "Pedido reembolsado ou estornado" ou "Descadastrou-se". |
 
 :::note
-Quem já tinha o produto de saída antes de entrar na sequência também conta como "converteu", mesmo sem ter recebido nenhum e-mail.
+Só conta como "converteu" quem comprou o produto de saída depois de entrar na sequência.
 :::
 
 ---

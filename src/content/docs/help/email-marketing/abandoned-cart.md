@@ -66,4 +66,4 @@ Na mesma tela, desmarque **Enviar lembretes** e clique em **Salvar**. Nenhum lem
 
 O card **Recuperado** no Dashboard mostra quanto voltou em vendas no período escolhido e quantos carrinhos foram recuperados. Um carrinho conta como recuperado quando a pessoa recebeu ao menos um lembrete e comprou o produto em até 7 dias. Se o pedido for reembolsado, ele sai da conta.
 
-A tela **Carrinho abandonado** também mostra os números dos últimos 30 dias, incluindo quantos lembretes foram enviados. Os lembretes entram no uso de e-mails da loja.
+A tela **Carrinho abandonado** também mostra os números dos últimos 30 dias, incluindo quantos lembretes foram enviados.

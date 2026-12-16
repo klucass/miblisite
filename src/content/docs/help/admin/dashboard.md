@@ -19,7 +19,7 @@ A opção padrão é 30 dias.
 
 ### Indicadores principais
 
-Quatro cartões no topo resumem o período:
+Quatro cartões no topo resumem o período, e um quinto mostra o que a recuperação de carrinho trouxe de volta:
 
 | Indicador | O que mede |
 |-----------|------------|
@@ -27,6 +27,7 @@ Quatro cartões no topo resumem o período:
 | Vendas | Quantidade de pedidos pagos. |
 | Ticket médio | Receita dividida pelo número de vendas. |
 | Conversão | Percentual de visitantes do checkout que viraram pedido. |
+| Recuperado | Valor e quantidade de vendas que voltaram pelos lembretes de [carrinho abandonado](/help/email-marketing/abandoned-cart/). Clicando nele você vai para a tela de configuração dos lembretes. |
 
 Cada cartão traz também a variação em relação ao período anterior. Nos períodos fixos, a comparação é com a janela imediatamente anterior de mesmo tamanho: 7 dias contra os 7 dias antes deles. Em "Este mês", a comparação é com o mesmo recorte do mês passado, ou seja, dia 1 até hoje contra dia 1 até a mesma data no mês anterior.
 
@@ -78,6 +79,8 @@ Cada valor diferente vira uma linha no ranking. Sem essa marcação, a venda ent
 
 Vale usar um `utm_source` por canal: `instagram`, `youtube`, `newsletter`, `whatsapp`. Maiúsculas e espaços não fazem diferença, então `Instagram` e `instagram` contam junto.
 
+A marcação funciona também nos links da sua página de vendas externa que apontam para o checkout. Os outros parâmetros (`utm_medium`, `utm_campaign` etc.) ficam guardados no pedido e aparecem no detalhe dele. Veja mais em [parâmetros do checkout](/help/sales/checkout-params/).
+
 ### Últimas vendas
 
 A lista dos dez pedidos mais recentes, com cliente, produto, valor, status e data. Um ícone ao lado do valor indica se foi Pix, cartão ou produto gratuito. Clique em qualquer linha para abrir os detalhes completos do pedido.
@@ -106,8 +109,10 @@ O menu é dividido em três grupos.
 | Menu | Cupons | Criar e gerenciar [cupons de desconto](/help/sales/coupons/). |
 | E-mail marketing | Sequências | Montar [sequências de e-mails](/help/email-marketing/sequences/) enviadas automaticamente. |
 | E-mail marketing | Campanhas | Criar e disparar [campanhas de e-mail](/help/email-marketing/broadcasts/). |
+| E-mail marketing | Carrinho abandonado | Ligar, desligar e editar os [lembretes de carrinho abandonado](/help/email-marketing/abandoned-cart/). |
 | Configurações | Minha loja | Editar nome, URL, logo e descrição da loja. |
 | Configurações | Integrações | Conectar [gateways de pagamento](/help/payments/setup-payments/), configurar [webhooks](/help/integrations/webhooks/) e [pixels de rastreamento](/help/integrations/pixels/). |
+| Configurações | Faturamento | Acompanhar a [comissão da Miblify](/help/admin/billing/), as faturas semanais e o cartão de cobrança. |
 
 ## Vitrine pública
 

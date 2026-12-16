@@ -57,7 +57,7 @@ Na liberação por dias, a contagem começa quando o pagamento é confirmado, n�
 
 Quem recebe o produto por [liberação manual](/help/sales/customers/) começa a contar no momento em que o acesso foi liberado.
 
-Na data fixa, o horário que você digita vale como horário de Brasília.
+Na data fixa, você digita a data e a hora no seu horário local (o campo mostra qual fuso está sendo usado). Cada aluno vê o horário de liberação convertido para o fuso dele.
 
 A regra vale para todos os alunos, inclusive para quem já comprou. Se você mudar um módulo de "Imediata" para "Em uma data fixa", ele fecha também para quem já tinha acesso, até a nova data chegar.
 

@@ -45,13 +45,15 @@ Hoje o cartão de crédito funciona com o Mercado Pago. O Pix funciona com o Mer
 
 1. O cliente preenche nome, e-mail e CPF.
 2. Escolhe **Cartão de Crédito**.
-3. Digita número, validade, código de segurança e o nome como está no cartão.
+3. Digita número, validade, código de segurança e o nome como está no cartão. O checkout aceita as bandeiras mais usadas no Brasil, inclusive Elo e Hipercard (com até 19 dígitos), American Express e Diners.
 4. Escolhe o número de parcelas.
 5. Clica em **Finalizar Pagamento**.
 
 Se o pagamento for aprovado, o cliente vai para a tela "Pagamento aprovado!" e o pedido passa para pago na hora, com o acesso liberado.
 
-Se o banco recusar, o cliente continua no checkout e vê o motivo, quando o Mercado Pago informa: saldo insuficiente, código de segurança incorreto, cartão bloqueado, entre outros. Ele pode corrigir os dados, tentar outro cartão ou pagar com Pix.
+Às vezes o Mercado Pago coloca o pagamento em análise antes de aprovar. Nesse caso o cliente vê a tela "Pagamento em análise", com o aviso de que não precisa pagar de novo, e o pedido fica aguardando. Quando a análise termina e o pagamento é aprovado, o pedido passa para pago e o acesso é liberado sozinho. Se for recusado, o pedido é cancelado.
+
+Se o banco recusar, o cliente continua no checkout e vê o motivo, quando o Mercado Pago informa: saldo insuficiente, código de segurança incorreto, cartão bloqueado, entre outros. Ele pode corrigir os dados, tentar outro cartão ou pagar com Pix. Uma tentativa recusada não gasta o uso do cupom, e o cliente pode receber os lembretes de [carrinho abandonado](/help/email-marketing/abandoned-cart/) se não voltar para concluir.
 
 ### Parcelamento
 
@@ -71,7 +73,11 @@ O cliente preenche nome e e-mail, e o produto é liberado na hora.
 
 ## Cancelamento automático de Pix
 
-Um Pix que não for pago em até uma hora é cancelado sozinho. Dentro dessa janela, a Miblify confere o pagamento com o gateway de tempos em tempos, para que nenhuma confirmação se perca no caminho.
+Um Pix que não for pago em até uma hora é cancelado sozinho. Dentro dessa janela, a Miblify confere o pagamento com o gateway de tempos em tempos, para que nenhuma confirmação se perca no caminho. Depois do cancelamento, o cliente pode receber os lembretes de [carrinho abandonado](/help/email-marketing/abandoned-cart/).
+
+## Origem da venda (UTMs)
+
+Se o link que trouxe o cliente tiver parâmetros UTM, por exemplo o link da sua página de vendas, eles acompanham o cliente até a compra. A origem aparece no detalhe do pedido, no ranking de origem do dashboard e no webhook. Veja como montar esses links em [parâmetros do checkout](/help/sales/checkout-params/).
 
 ## Acompanhando suas vendas
 
