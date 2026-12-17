@@ -149,9 +149,19 @@ Depois do descadastro:
 
 O descadastro vale só para a sua loja. Se o cliente comprar em outra loja da Miblify, os e-mails dela continuam.
 
+Se o cliente marcar o seu e-mail como spam, o efeito é o mesmo de um descadastro da sua loja.
+
 :::note
 Hoje não há como desfazer um descadastro pelo painel.
 :::
+
+---
+
+## Endereços inexistentes e reclamações de spam
+
+Quando um e-mail volta porque o endereço não existe, esse endereço deixa de receber e-mails de marketing de qualquer loja da Miblify. Os e-mails das compras continuam sendo enviados normalmente.
+
+Se muitos clientes da sua loja marcarem os e-mails como spam, ou se muitos endereços da sua lista não existirem, a Miblify pausa as campanhas, sequências e lembretes de carrinho da sua loja até analisar o caso. Para evitar isso, mande e-mails só para quem comprou ou pegou um produto na sua loja e escreva sobre o que a pessoa espera receber.
 
 ---
 
