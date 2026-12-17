@@ -131,9 +131,9 @@ Ao abrir uma campanha enviada, você vê o assunto, o conteúdo, o público e o 
 
 ## Como o e-mail chega ao cliente
 
-O remetente é o nome da sua loja. Quando o cliente responde, a resposta vai para o e-mail da sua conta na Miblify.
+O remetente é o nome da sua loja, com um endereço só dela, formado pelo endereço da loja: a loja `sualoja.miblify.com` envia de `sualoja@stores.miblify.com`. Quando o cliente responde, a resposta vai para o e-mail da sua conta na Miblify.
 
-O topo do e-mail mostra o logo da loja, ou o nome dela se você não tiver logo. O rodapé explica que a pessoa recebeu o e-mail por ser cliente da sua loja e traz o link de descadastro.
+O topo do e-mail mostra o logo da loja, ou o nome dela se você não tiver logo. O rodapé explica que a pessoa recebeu o e-mail por ser cliente da sua loja, traz o link de descadastro e o selo "Enviado com Miblify".
 
 ---
 
@@ -148,8 +148,6 @@ Depois do descadastro:
 - Os e-mails das compras, como recibo e acesso ao produto, continuam chegando normalmente.
 
 O descadastro vale só para a sua loja. Se o cliente comprar em outra loja da Miblify, os e-mails dela continuam.
-
-O rodapé pode ter também um segundo link, "Não quero receber e-mails de nenhuma loja enviados pela Miblify". Esse bloqueia os e-mails de marketing de todas as lojas da plataforma, inclusive a sua.
 
 :::note
 Hoje não há como desfazer um descadastro pelo painel.

@@ -155,9 +155,9 @@ Na lista de sequências, clique no ícone de lixeira e confirme. Os envios param
 
 ## Como o e-mail chega ao cliente
 
-Todo e-mail sai com o nome da sua loja como remetente. Quando o cliente responde, a resposta vai para o e-mail da sua conta na Miblify.
+Todo e-mail sai com o nome da sua loja como remetente, de um endereço só dela (`sualoja@stores.miblify.com`). Quando o cliente responde, a resposta vai para o e-mail da sua conta na Miblify.
 
-O topo do e-mail mostra o logo da loja, ou o nome dela se você não tiver logo. No rodapé há um link para o cliente parar de receber e-mails da sua loja. Veja mais sobre isso em [Campanhas](/help/email-marketing/broadcasts/#descadastro).
+O topo do e-mail mostra o logo da loja, ou o nome dela se você não tiver logo. No rodapé há o selo "Enviado com Miblify" e um link para o cliente parar de receber e-mails da sua loja. Veja mais sobre isso em [Campanhas](/help/email-marketing/broadcasts/#descadastro).
 
 ---
 
